@@ -62,6 +62,7 @@ public class CompetitorList {
         SAMCompetitor top = getTopPerformer();
         if (top != null) {
             report.append("TOP PERFORMER:\n");
+            report.append("ID: " + top.getCompetitorID() + " ");
             report.append(top.getName().getFullName() + " with score " + 
                           String.format("%.1f", top.getOverallScore()) + "\n");
         } else {
